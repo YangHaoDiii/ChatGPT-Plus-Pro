@@ -4,6 +4,7 @@ ChatGPT Plus / Pro 会员直接充到你自己的账号：不换号、不共享�
 
 - 下单入口：<https://prodclub.ai/r/3RNWSQ>
 - 优惠码：`3RNWSQ`（从上面的链接进入会自动填好）
+- 帮助中心：<https://prodclub.ai/help?pc=3RNWSQ>
 
 <p align="center"><img src="assets/poster.png" width="360" alt="ChatGPT 会员原号直充"></p>
 
@@ -99,3 +100,10 @@ Codex 桌面端第一次登录时会要求验证手机号，没有海外号码�
 - 接码只用于 Codex 首次登录，注册和 Gmail 验证无法收到验证码，请勿下单。
 - 浏览器环境或 IP 不干净时可能收不到验证码，可换个账号或隔一会儿再试；号码到期未收到验证码不收费，收到验证码后不退款。
 - Session 等于账号的登录凭证，只在订单页提交，不要发给任何人；订单链接也不要转发。
+
+## 帮助与交流
+
+- 帮助中心：<https://prodclub.ai/help?pc=3RNWSQ>
+- QQ 交流群：110949394（扫码加入）
+
+<p align="center"><img src="assets/qq-group.jpg" width="320" alt="QQ 交流群 110949394"></p>
