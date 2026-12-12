@@ -54,7 +54,7 @@ ChatGPT Plus / Pro 会员直接充到你自己的账号：不换号、不共享�
 
 ### 第四步：交 Session
 
-1. 在已登录 ChatGPT 的同一个浏览器里，打开订单页给出的链接 <https://chatgpt.com/api/auth/session>。
+1. 在已登录 ChatGPT 的同一个浏览器里，打开订单页上给出的链接。
 
    <img src="assets/steps/06-session-guide.png" alt="订单页的提交说明">
 
